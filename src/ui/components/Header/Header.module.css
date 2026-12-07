@@ -1,0 +1,71 @@
+@import "../../../App.css";
+
+.bar {
+  background-color: var(--baground);
+  width: 100%;
+  height: var(--headerHeight);
+  display: flex;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  z-index: 1002;
+}
+.barContent {
+  width: 95%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.logo {
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  font-size: var(--bigSize);
+  font-weight: var(--largeWeight);
+}
+.icon {
+  color: var(--primary);
+}
+.tabs {
+  width: 800px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-content: flex-start;
+  margin-top: 20px;
+}
+.tab {
+  cursor: pointer;
+  font-weight: var(--largeWeight);
+  color: var(--primary);
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+}
+.tab:hover {
+  color: var(--nonPprimaryColor);
+  text-underline-offset: 1px;
+}
+.isActive {
+  color: var(--nonPprimaryColor);
+}
+.burger {
+  display: none;
+  position: fixed;
+  top: 0;
+  right: 0;
+  margin: 20px;
+  z-index: 1002;
+}
+.notVisible {
+  display: none;
+}
+@media (max-width: 768px) {
+  .bar {
+    display: none;
+  }
+
+  .burger {
+    display: flex; /* Показываем бургер */
+  }
+}

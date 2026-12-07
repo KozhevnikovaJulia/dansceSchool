@@ -1,0 +1,95 @@
+@import "../../../App.css";
+
+.pageWrapper {
+  margin-top: var(--headerHeight);
+  background-color: var(--primary);
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.contentTitle {
+  text-align: center;
+}
+.contentWrap {
+  z-index: 1000;
+  color: var(--baground);
+  width: 80%;
+}
+.bigTitle {
+  font-size: var(--veryBigSize);
+  font-weight: var(--largeWeight);
+}
+
+.schedule-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.calendar-wrapper {
+  height: 650px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 10px;
+}
+
+/* Стили для календаря */
+.rbc-event {
+  border-radius: 5px !important;
+  padding: 2px 8px !important;
+}
+
+.rbc-event-content {
+  font-size: 13px;
+}
+
+.rbc-header {
+  background: #f8f9fa;
+  padding: 12px !important;
+  font-weight: 600;
+  color: #333;
+}
+
+.rbc-today {
+  background: #f8fdf5 !important;
+}
+
+.rbc-off-range-bg {
+  background: #fafafa;
+}
+
+.rbc-btn-group button {
+  background: #f0f0f0 !important;
+  color: #333 !important;
+  border: none !important;
+  padding: 6px 15px !important;
+}
+
+.customEvent {
+  background-color: white;
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: var(--standartSize);
+  font-weight: var(--standartWeighn);
+}
+
+@media (max-width: 768px) {
+  .schedule-container {
+    padding: 10px;
+  }
+
+  .schedule-controls {
+    gap: 5px;
+  }
+
+  .calendar-wrapper {
+    height: 500px;
+    padding: 5px;
+  }
+}

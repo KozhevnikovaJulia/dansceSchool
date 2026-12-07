@@ -1,0 +1,60 @@
+@import "../../../App.css";
+
+.pageWrapper {
+  margin-top: var(--headerHeight);
+  background-color: var(--primary);
+}
+.block {
+  background-color: var(--primary);
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.bigImg {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+.textImg {
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  z-index: 1000;
+  color: var(--primary);
+  font-size: 4rem;
+  font-weight: var(--largeWeight);
+}
+.title {
+  font-size: var(--bigSize);
+  font-weight: var(--largeWeight);
+  color: var(--nonPprimaryColor);
+}
+.bigTitle {
+  font-size: var(--veryBigSize);
+  font-weight: var(--largeWeight);
+  color: var(--nonPprimaryColor);
+}
+.bigText {
+  font-size: var(--largeSize);
+}
+.btn {
+  width: 400px;
+  height: 80px;
+  background-color: var(--nonPprimaryColor);
+  color: var(--baground);
+
+  font-size: var(--largeSize);
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px;
+}
+.btn:hover {
+  background-color: var(--baground);
+  color: var(--nonPprimaryColor);
+}

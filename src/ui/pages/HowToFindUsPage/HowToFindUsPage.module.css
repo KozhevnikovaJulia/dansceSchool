@@ -1,0 +1,58 @@
+@import "../../../App.css";
+
+.pageWrapper {
+  margin-top: var(--headerHeight);
+  background-image: url("https://optim.tildacdn.com/tild6663-6261-4136-a332-643265303561/-/format/webp/12_1.png");
+  background-size: cover;
+  background-color: rgba(17, 17, 17, 0.134);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.contentTitle {
+  text-align: center;
+}
+.contentWrap {
+  z-index: 1000;
+  color: var(--baground);
+  font-size: 4rem;
+  font-weight: var(--largeWeight);
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 80%;
+}
+
+.contentItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+  height: 400px;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: var(--bigSize);
+  font-weight: var(--largeWeight);
+}
+.bigTitle {
+  font-size: var(--veryBigSize);
+  font-weight: var(--largeWeight);
+}
+
+.bigText {
+  font-size: var(--largeSize);
+}
+.icon {
+  width: 140px;
+  height: 140px;
+}

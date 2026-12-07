@@ -1,0 +1,33 @@
+@import "../../../App.css";
+
+.pageWrapper {
+  margin-top: var(--headerHeight);
+  background-color: var(--baground);
+}
+.block {
+  background-color: var(--primary);
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.contentBlock {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 80%;
+}
+.contentItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 360px;
+  height: 400px;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
